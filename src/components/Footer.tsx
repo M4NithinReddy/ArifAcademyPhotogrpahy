@@ -48,17 +48,19 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-muted-foreground">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary" />
-                <span>Hyderabad, Telangana, India</span>
+                <span>4th Floor, Pillar No.1680, Silver Square Building, 36, Cable Bridge Rd, Aditya Enclave, Venkatagiri, Jubilee Hills, Hyderabad, Telangana 500033</span>
               </li>
               <li className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Phone className="w-4 h-4 flex-shrink-0 text-primary" />
-                <a href="tel:+917075779140" className="hover:text-primary transition-colors">
-                  +91 70757 79140
+                <a href="tel:+917075791400" className="hover:text-primary transition-colors">
+                  +91 70757 91400
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm text-muted-foreground">
                 <Mail className="w-4 h-4 flex-shrink-0 text-primary" />
-                <span>info@arifacademy.in</span>
+                <a href="mailto:arifacademyofphotography@gmail.com" className="hover:text-primary transition-colors">
+                  arifacademyofphotography@gmail.com
+                </a>
               </li>
             </ul>
           </div>
