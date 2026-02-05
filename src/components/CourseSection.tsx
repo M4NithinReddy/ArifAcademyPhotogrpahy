@@ -84,7 +84,7 @@ const CourseSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="course" className="h-screen relative flex items-center justify-center py-8">
+    <section id="course" className="min-h-screen relative flex items-center justify-center py-16 md:py-20 px-4">
       <div className="container" ref={ref}>
         <div className="text-center mb-8">
           <motion.span

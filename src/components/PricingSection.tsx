@@ -21,7 +21,7 @@ const PricingSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="pricing" className="h-screen relative flex items-center justify-center py-8">
+    <section id="pricing" className="min-h-screen relative flex items-center justify-center py-16 md:py-20 px-4">
       <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/20 to-background" />
 
       <div className="container relative z-10" ref={ref}>
@@ -55,7 +55,7 @@ const PricingSection = () => {
             {/* Glow effect */}
             <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/50 to-accent/50 rounded-2xl blur opacity-20" />
 
-            <div className="relative bg-card rounded-2xl p-6">
+            <div className="relative bg-card rounded-2xl p-4 sm:p-6">
               {/* Badge - inside the card */}
               <div className="flex justify-center mb-4">
                 <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent text-accent-foreground text-sm font-semibold shadow-lg">
@@ -79,7 +79,7 @@ const PricingSection = () => {
                 <p className="text-muted-foreground text-sm mt-1">One-time payment</p>
               </div>
 
-              <div className="grid grid-cols-2 gap-2 mb-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-4">
                 {features.map((feature, index) => (
                   <div key={feature} className="flex items-center gap-2">
                     <div className="flex-shrink-0 w-4 h-4 rounded-full bg-primary/20 flex items-center justify-center">

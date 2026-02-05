@@ -7,7 +7,7 @@ const AboutSection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="about" className="h-screen relative overflow-hidden flex items-center justify-center py-8">
+    <section id="about" className="min-h-screen relative overflow-hidden flex items-center justify-center py-16 md:py-20 px-4">
       <div className="absolute inset-0 bg-gradient-to-b from-background via-secondary/20 to-background" />
 
       <div className="container relative z-10" ref={ref}>

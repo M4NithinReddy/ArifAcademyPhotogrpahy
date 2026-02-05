@@ -44,7 +44,7 @@ const GallerySection = () => {
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="columns-2 md:columns-3 gap-4 space-y-4"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
         >
           {galleryImages.map((image, index) => (
             <motion.div
@@ -52,12 +52,12 @@ const GallerySection = () => {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={isInView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.5, delay: 0.1 * index }}
-              className="gallery-image overflow-hidden rounded-xl shadow-lg break-inside-avoid mb-4"
+              className="gallery-image overflow-hidden rounded-xl shadow-lg"
             >
               <img
                 src={image.src}
                 alt={image.alt}
-                className="w-full h-auto object-contain transition-transform duration-700 hover:scale-105"
+                className="w-full h-auto transition-transform duration-700 hover:scale-105"
               />
             </motion.div>
           ))}

@@ -4,7 +4,7 @@ import { MapPin, Phone, Mail } from "lucide-react";
 const Footer = () => {
   return (
     <footer className="border-t border-border bg-card/50">
-      <div className="container py-8">
+      <div className="container py-8 px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand */}
           <div>
@@ -56,9 +56,9 @@ const Footer = () => {
                   +91 70757 91400
                 </a>
               </li>
-              <li className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Mail className="w-4 h-4 flex-shrink-0 text-primary" />
-                <a href="mailto:arifacademyofphotography@gmail.com" className="hover:text-primary transition-colors">
+              <li className="flex items-start gap-3 text-sm text-muted-foreground">
+                <Mail className="w-4 h-4 mt-0.5 flex-shrink-0 text-primary" />
+                <a href="mailto:arifacademyofphotography@gmail.com" className="hover:text-primary transition-colors break-all">
                   arifacademyofphotography@gmail.com
                 </a>
               </li>

@@ -9,7 +9,7 @@ const CTASection = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="h-screen relative overflow-hidden flex items-center justify-center py-8">
+    <section className="min-h-screen relative overflow-hidden flex items-center justify-center py-16 md:py-20 px-4">
       <div className="container" ref={ref}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -20,7 +20,7 @@ const CTASection = () => {
           {/* Glow background */}
           <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-3xl blur-3xl" />
 
-          <div className="relative bg-card/50 backdrop-blur-sm border border-border rounded-3xl p-12 md:p-16">
+          <div className="relative bg-card/50 backdrop-blur-sm border border-border rounded-3xl p-8 md:p-12 lg:p-16">
             <motion.h2
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
